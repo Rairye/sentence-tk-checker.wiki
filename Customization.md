@@ -64,3 +64,23 @@ w.delete_title("dr.")
 
 ```
 
+## Default alphabetic characters, vowels, punctuation characters, sentence-end punctuation characters
+
+```python
+w = checker()
+
+#Default alphabetic characters
+print(w.get_abc_set())
+
+#Default vowels
+print(w.get_vowel_set())
+
+#Default punctuation characters
+print(w.get_punctuation_set())
+
+#Default sentence-end punctuation characters
+print(w.get_end_punctuation_set())
+
+```
+
+
