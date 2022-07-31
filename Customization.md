@@ -12,7 +12,7 @@ w.set_detect_novel_abbr(True)
 
 ```
 
-## Defined abbreviations
+## Default abbreviations
 
 Some abbreviations are defined by default. You can obtain a list of them using the following code.
 
@@ -22,3 +22,45 @@ w = checker()
 print(w.get_abbre_set())
 
 ```
+
+## User-defined abbreviations
+
+Users can define their own abbreviations.
+
+```python
+
+w = checker()
+#Add an abbreviation. Returns True if the argument is a string. Otherwise, returns False.
+w.add_abbre("mnst.")
+
+#Remove a default abbreviation or user-defined abbreviation. Returns True if the argument is a string and the abbreviation is in the set. Otherwise, returns False.
+w.delete_abbre("mnst.")
+
+```
+
+## Default titles
+
+Some titles are defined by default. You can obtain a list of them using the following code.
+
+```python
+
+w = checker()
+print(w.get_title_set())
+
+```
+
+## User-defined titles
+
+Users can define their own titles.
+
+```python
+
+w = checker()
+#Add a title. Returns True if the argument is a string. Otherwise, returns False.
+w.add_title("dr.")
+
+#Remove a default title or user-defined title. Returns True if the argument is a string and the abbreviation is in the set. Otherwise, returns False.
+w.delete_title("dr.")
+
+```
+
