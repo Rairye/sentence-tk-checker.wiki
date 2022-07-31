@@ -83,4 +83,34 @@ print(w.get_end_punctuation_set())
 
 ```
 
+## User-defined alphabetic characters, vowels, punctuation characters, sentence-end punctuation characters
+
+```python
+w = checker()
+
+#Add alphabetic character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
+w.add_to_abc_set("é"))
+
+#Resets the alphabetic characters to the default values.
+w.reset_abc_set()
+
+#Add vowel character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
+w.add_to_vowel_set("é"))
+
+#Resets the vowel characters to the default values.
+w.reset_vowel_set()
+
+#Add punctuation character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
+w.add_to_punctuation_set("：")
+
+#Resets the punctuation characters to the default values.
+w.reset_punctuation_set()
+
+#Add sentence-end punctuation character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
+w.add_to_end_punctuation_set("？")
+
+#Resets the sentence-end punctuation characters to the default values.
+w.reset_end_punctuation_set()
+
+```
 
