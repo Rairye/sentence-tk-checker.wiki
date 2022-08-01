@@ -36,6 +36,9 @@ w.add_abbre("mnst.")
 #Remove a default abbreviation or user-defined abbreviation. Returns True if the argument is a string and the abbreviation is in the set. Otherwise, returns False.
 w.delete_abbre("mnst.")
 
+##Reset the abbreviations to the default values.
+w.reset_abbre_set()
+
 ```
 
 ## Default titles
@@ -61,6 +64,9 @@ w.add_title("dr.")
 
 #Remove a default title or user-defined title. Returns True if the argument is a string and the abbreviation is in the set. Otherwise, returns False.
 w.delete_title("dr.")
+
+##Reset the titles to the default values.
+w.reset_vowel_set()
 
 ```
 
@@ -91,25 +97,37 @@ w = checker()
 #Add alphabetic character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
 w.add_to_abc_set("é"))
 
-#Resets the alphabetic characters to the default values.
+#Remove a default or user-defined alphabetic character. Returns True if the argument is a string and the character is in the set. Otherwise, returns False.
+w.delete_abc("a")
+
+#Reset the alphabetic characters to the default values.
 w.reset_abc_set()
 
 #Add vowel character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
 w.add_to_vowel_set("é"))
 
-#Resets the vowel characters to the default values.
+#Remove a default or user-defined vowel character. Returns True if the argument is a string and the character is in the set. Otherwise, returns False.
+w.delete_vowel("e")
+
+#Reset the vowel characters to the default values.
 w.reset_vowel_set()
 
 #Add punctuation character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
 w.add_to_punctuation_set("：")
 
-#Resets the punctuation characters to the default values.
+#Remove a default or user-defined punctuation character. Returns True if the argument is a string and the character is in the set. Otherwise, returns False.
+w.delete_punctuation("(")
+
+#Reset the punctuation characters to the default values.
 w.reset_punctuation_set()
 
 #Add sentence-end punctuation character. Returns True if the character is a string with a length of 1. Otherwise, returns False.
 w.add_to_end_punctuation_set("？")
 
-#Resets the sentence-end punctuation characters to the default values.
+#Remove a default or user-defined sentence-end punctuation character. Returns True if the argument is a string and the character is in the set. Otherwise, returns False.
+w.delete_end_punctuation(".")
+
+#Reset the sentence-end punctuation characters to the default values.
 w.reset_end_punctuation_set()
 
 ```
